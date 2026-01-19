@@ -1,0 +1,95 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Doğum Günü 💗</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="stage">
+
+        <!-- KALP (Başlangıç) -->
+        <div id="heartWrap" role="button" aria-label="Kalbe tıkla">
+            <svg id="heartSvg" viewBox="0 0 100 90" aria-hidden="true">
+                <path id="heartPath"
+                      d="M50 82
+             C20 62, 4 45, 6 26
+             C8 14, 14 6, 26 6
+             C36 6, 45 12, 50 20
+             C55 12, 64 6, 74 6
+             C86 6, 92 14, 94 26
+             C96 45, 80 62, 50 82 Z" />
+            </svg>
+            <div class="hint">tıkla</div>
+        </div>
+
+        <!-- KÜRE -->
+        <div id="ball" aria-hidden="true"></div>
+
+        <!-- AĞAÇ -->
+        <div id="treeWrap" aria-hidden="true">
+            <svg id="treeSvg" viewBox="0 0 600 600">
+                <g id="treeGroup">
+                    <!-- Gövde (dolgu) -->
+                    <path id="trunkFill" d="M300 560
+            C292 520, 290 470, 296 420
+            C302 360, 300 320, 300 280
+            C300 235, 300 200, 300 150
+            C308 200, 312 235, 312 280
+            C312 320, 314 360, 320 420
+            C326 470, 324 520, 316 560 Z" />
+
+                    <!-- Gövde çizim (stroke) -->
+                    <path class="branch trunk" d="M300 560
+            C295 500, 292 450, 300 400
+            C308 350, 306 310, 300 270
+            C294 230, 294 190, 300 150" />
+
+                    <!-- Dallar -->
+                    <path class="branch" d="M300 340 C260 330, 235 300, 200 270 C175 250, 160 230, 150 210" />
+                    <path class="branch" d="M300 330 C340 320, 370 290, 410 260 C435 240, 455 215, 470 190" />
+
+                    <path class="branch" d="M300 290 C265 275, 240 250, 220 220 C205 195, 190 170, 175 150" />
+                    <path class="branch" d="M300 290 C335 275, 360 250, 380 220 C395 195, 410 170, 425 150" />
+
+                    <path class="branch" d="M300 250 C270 235, 250 215, 235 190 C220 165, 210 145, 205 130" />
+                    <path class="branch" d="M300 250 C330 235, 350 215, 365 190 C380 165, 390 145, 395 130" />
+
+                    <path class="branch" d="M300 220 C280 210, 265 195, 252 175 C240 155, 232 138, 228 124" />
+                    <path class="branch" d="M300 220 C320 210, 335 195, 348 175 C360 155, 368 138, 372 124" />
+                </g>
+            </svg>
+
+            <!-- Kalp yapraklar JS ile buraya basılır -->
+            <div id="leafHearts"></div>
+        </div>
+
+        <!-- YAZI PANELİ -->
+        <div id="textPanel" aria-hidden="true">
+            <div class="title">💌</div>
+            <div id="typeArea"></div>
+
+            <!-- sürpriz -->
+            <div id="giftWrap" class="hidden">
+                <button id="giftBtn" type="button" aria-label="Sürprizi aç">
+                    🎁
+                    <div class="giftSub">küçük bir sürpriz var</div>
+                </button>
+            </div>
+        </div>
+
+        <!-- FOTO OVERLAY -->
+        <div id="surpriseOverlay" class="hidden" aria-hidden="true">
+            <div class="overlayCard">
+                <div class="overlayHearts" id="overlayHearts"></div>
+                <img id="surpriseImg" src="surpriz.jpg" alt="Sürpriz" />
+                <div class="overlayHint">kapatmak için boş yere tıkla</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
